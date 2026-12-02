@@ -96,6 +96,12 @@ header {
   color: var(--gold-spark);
 }
 
+.brand img {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+}
+
 .brand-title {
   font-family: var(--font-display);
   font-size: 1.25rem;
