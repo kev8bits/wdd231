@@ -1,0 +1,54 @@
+@media (min-width: 48rem) {
+  .site-top {
+    background-color: var(--iron-dark);
+    border-bottom: 3px solid var(--ember-primary);
+  }
+
+  .site-top-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  header {
+    border-bottom: none;
+    padding: 0.85rem 0;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .navigation {
+    display: block;
+    background-color: transparent;
+  }
+
+  .navigation ul {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .navigation li {
+    border-bottom: none;
+  }
+
+  .navigation a {
+    padding: 0.55rem 1rem;
+    border-radius: var(--radius-sm);
+  }
+
+  main {
+    padding: 2rem 1.5rem 3rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.2fr 1fr 1.2fr;
+    align-items: start;
+    padding: 0 0.5rem;
+  }
+}

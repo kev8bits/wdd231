@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="La Peña del Fuego Emblem">
+  <circle cx="50" cy="50" r="46" fill="#181512" stroke="#b53814" stroke-width="5" />
+  <circle cx="50" cy="50" r="39" fill="none" stroke="#6e5320" stroke-width="1.5" />
+
+  <line x1="28" y1="67" x2="72" y2="27" stroke="#524a44" stroke-width="3" stroke-linecap="round" />
+  <line x1="72" y1="67" x2="28" y2="27" stroke="#524a44" stroke-width="3" stroke-linecap="round" />
+
+  <path d="M50 18 C59 31, 68 41, 68 53 C68 63, 60 70, 50 70 C40 70, 32 63, 32 53 C32 45, 37 38, 41 33 C40 39, 43 42, 46 40 C44 32, 46 24, 50 18 Z" fill="#b53814" />
+  <path d="M50 34 C55 42, 60 47, 60 55 C60 61, 55.5 66, 50 66 C44.5 66, 40 61, 40 55 C40 50, 43 46, 46 43 C46 46, 48 48, 50 46 C49 42, 49 38, 50 34 Z" fill="#f4b942" />
+  <path d="M50 48 C53 52, 55 55, 55 59 C55 62, 52.8 64.5, 50 64.5 C47.2 64.5, 45 62, 45 59 C45 56, 47 52, 50 48 Z" fill="#f8f5f0" />
+
+  <circle cx="35" cy="26" r="2" fill="#f4b942" />
+  <circle cx="65" cy="24" r="1.8" fill="#f4b942" />
+
+  <rect x="27" y="73" width="46" height="4" rx="2" fill="#f4b942" />
+  <rect x="33" y="80" width="34" height="3.5" rx="1.75" fill="#b53814" />
+</svg>

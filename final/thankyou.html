@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Confirmation summary for your La Peña del Fuego membership application and Santa Fe event reservation.">
+  <meta name="author" content="Kevin Herrera">
+  <meta property="og:title" content="Registration Confirmed | La Peña del Fuego">
+  <meta property="og:description" content="Review your submitted peña reservation and membership details for La Peña del Fuego in Santa Fe.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kev8bits.github.io/wdd231/final/thankyou.html">
+  <meta property="og:image" content="https://kev8bits.github.io/wdd231/final/images/hero-asado.webp">
+  <title>Registration Confirmed | La Peña del Fuego</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/base-larger.css" media="(min-width: 48rem)">
+  <link rel="stylesheet" href="styles/events.css">
+  <script type="module" src="scripts/main.mjs"></script>
+</head>
+<body>
+  <div class="site-top">
+    <div class="site-top-inner">
+      <header>
+        <a href="index.html" class="brand">
+          <img src="images/logo-fuego.svg" alt="La Peña del Fuego Emblem" width="46" height="46">
+          <span>
+            <span class="brand-title">La Peña del Fuego</span>
+            <span class="brand-subtitle">Santa Fe &bull; Est. 2024</span>
+          </span>
+        </a>
+        <button id="ham-btn" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+      </header>
+
+      <nav id="nav-bar" class="navigation" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cuts.html">Cuts &amp; Techniques</a></li>
+          <li><a href="events.html">Events &amp; Join</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="confirmation-card" aria-labelledby="confirm-heading">
+      <span class="event-tag">Firebox Reservation Logged</span>
+      <h1 id="confirm-heading">Welcome to La Peña del Fuego</h1>
+      <p>Your registration details have been recorded. Below is the summary of your upcoming peña reservation and guild membership selection.</p>
+
+      <div id="submission-summary" class="submission-summary" aria-live="polite"></div>
+
+      <div class="confirmation-actions">
+        <a href="cuts.html" class="btn-submit">Explore 16 Grill Cuts</a>
+        <a href="index.html" class="btn-outline">Return to Home</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-heading">La Peña del Fuego</p>
+        <p>Av. Almirante Brown 5200, Costanera</p>
+        <p>S3000 Santa Fe Capital, Argentina</p>
+        <p>contacto@penadelfuego.org.ar</p>
+      </div>
+
+      <div>
+        <p class="footer-heading">Project Resources</p>
+        <ul class="footer-links">
+          <li><a href="attributions.html">Resource Attributions</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">JavaScript Demo Video (3–5 min)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-heading">Community &amp; Course</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/kev8bits" target="_blank" rel="noopener noreferrer">GitHub (@kev8bits)</a></li>
+          <li><a href="../index.html">WDD 231 Course Portal</a></li>
+        </ul>
+        <p class="footer-meta">&copy; <span id="currentyear"></span> Kevin Herrera &bull; Santa Fe, Argentina</p>
+        <p id="lastModified" class="footer-meta"></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

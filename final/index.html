@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="La Peña del Fuego is an Argentine asado club in Santa Fe Capital dedicated to wood-fire cooking techniques, regional cuts, and monthly community gatherings.">
+  <meta name="author" content="Kevin Herrera">
+  <meta property="og:title" content="La Peña del Fuego | Argentine Asado Club in Santa Fe">
+  <meta property="og:description" content="Explore traditional Argentine wood-fire cooking, regional beef cuts, Santa Fe grill weather, and upcoming monthly peñas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kev8bits.github.io/wdd231/final/index.html">
+  <meta property="og:image" content="https://kev8bits.github.io/wdd231/final/images/hero-asado.webp">
+  <title>La Peña del Fuego | Argentine Asado Club in Santa Fe</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/hero-asado.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/base-larger.css" media="(min-width: 48rem)">
+  <link rel="stylesheet" href="styles/home.css">
+  <script type="module" src="scripts/main.mjs"></script>
+</head>
+<body>
+  <div class="site-top">
+    <div class="site-top-inner">
+      <header>
+        <a href="index.html" class="brand">
+          <img src="images/logo-fuego.svg" alt="La Peña del Fuego Emblem" width="46" height="46">
+          <span>
+            <span class="brand-title">La Peña del Fuego</span>
+            <span class="brand-subtitle">Santa Fe &bull; Est. 2024</span>
+          </span>
+        </a>
+        <button id="ham-btn" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+      </header>
+
+      <nav id="nav-bar" class="navigation" aria-label="Primary Navigation">
+        <ul>
+          <li class="current"><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="cuts.html">Cuts &amp; Techniques</a></li>
+          <li><a href="events.html">Events &amp; Join</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <span class="eyebrow">Wood-Fire Tradition in Santa Fe Capital</span>
+        <h1 id="hero-heading">Master the Ember, Honor the Cut, Share the Table</h1>
+        <p>From slow-rendered <em>costillar a la estaca</em> along the Setúbal lagoon to Friday night neighborhood <em>peñas</em>, our guild preserves authentic Argentine parrilla craft.</p>
+        <div class="hero-actions">
+          <a href="cuts.html" class="btn-primary">Explore 16 Grill Cuts</a>
+          <a href="events.html" class="btn-secondary">Join Next Peña</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="images/hero-image-asado.webp" alt="Traditional Argentine asado ribs searing over glowing quebracho embers" width="1200" height="675" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="dashboard-grid" aria-label="Club Live Status and Pillars">
+      <article class="panel weather-panel" aria-labelledby="weather-heading">
+        <div class="panel-header">
+          <h2 id="weather-heading">Santa Fe Grill Forecast</h2>
+          <span class="mono-tag">Live API</span>
+        </div>
+        <div id="weather-widget" class="weather-widget" aria-live="polite">
+          <p class="weather-loading">Checking wind and temperature in Santa Fe...</p>
+        </div>
+      </article>
+
+      <article class="panel pillars-panel" aria-labelledby="pillars-heading">
+        <div class="panel-header">
+          <h2 id="pillars-heading">The Asador Code</h2>
+          <span class="mono-tag">3 Pillars</span>
+        </div>
+        <ul class="pillar-list">
+          <li>
+            <strong>Hardwood Selection:</strong> Seasoning quebracho blanco and espinillo for steady, clean-burning coals without resin smoke.
+          </li>
+          <li>
+            <strong>Patience Over Flame:</strong> Cooking with radiant heat rather than open fire so marrow and marbling render evenly.
+          </li>
+          <li>
+            <strong>Table Hospitality:</strong> Serving achuras first, main cuts second, and always applauding the <em>asador</em>.
+          </li>
+        </ul>
+      </article>
+
+      <article class="panel next-event-panel" aria-labelledby="gathering-heading">
+        <div class="panel-header">
+          <h2 id="gathering-heading">Next Club Peña</h2>
+          <span class="mono-tag">Monthly</span>
+        </div>
+        <p class="event-date">Saturday, December 19 &bull; 12:30 PM</p>
+        <h3>Costillar &amp; Riverfront Autumn Fire</h3>
+        <p>Quincho Costanera Este, Santa Fe. Bring your carving knife, favorite Malbec, and appetite for a four-hour cross-iron roast.</p>
+        <a href="events.html" class="text-link">Reserve a Seat &rarr;</a>
+      </article>
+    </section>
+
+    <section class="featured-section" aria-labelledby="featured-heading">
+      <div class="section-bar">
+        <div>
+          <h2 id="featured-heading">Signature Grill Cuts</h2>
+          <p>Three essential cuts every member learns to control before leading the fire.</p>
+        </div>
+        <a href="cuts.html" class="text-link">View All 16 Cuts &amp; Filters &rarr;</a>
+      </div>
+
+      <div class="featured-grid">
+        <article class="cut-preview">
+          <img src="images/asado-de-tira.webp" alt="Asado de tira beef short ribs over wood embers" width="400" height="267" loading="lazy">
+          <div class="cut-preview-body">
+            <span class="cut-tag">Beef Cuts &bull; 90–120 min</span>
+            <h3>Asado de Tira</h3>
+            <p>Cross-cut short ribs seared bone-side down over medium quebracho embers with coarse sal parrillera.</p>
+          </div>
+        </article>
+
+        <article class="cut-preview">
+          <img src="images/entrana.webp" alt="Grilled Argentine outside skirt steak with lemon" width="400" height="267" loading="lazy">
+          <div class="cut-preview-body">
+            <span class="cut-tag">High Heat &bull; 12–16 min</span>
+            <h3>Entraña Fina</h3>
+            <p>Intensely marbled skirt steak blistered fast over fierce espinillo coals and finished with fresh lemon.</p>
+          </div>
+        </article>
+
+        <article class="cut-preview">
+          <img src="images/costillar-estaca.webp" alt="Full rack of beef ribs roasting on an iron cross beside wood fire" width="400" height="267" loading="lazy">
+          <div class="cut-preview-body">
+            <span class="cut-tag">Low &amp; Slow &bull; 4–5 hours</span>
+            <h3>Costillar a la Estaca</h3>
+            <p>Whole rib rack staked upright beside a quebracho fire and basted with warm garlic-rosemary salmuera.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-heading">La Peña del Fuego</p>
+        <p>Av. Almirante Brown 5200, Costanera</p>
+        <p>S3000 Santa Fe Capital, Argentina</p>
+        <p>contacto@penadelfuego.org.ar</p>
+      </div>
+
+      <div>
+        <p class="footer-heading">Project Resources</p>
+        <ul class="footer-links">
+          <li><a href="attributions.html">Resource Attributions</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">JavaScript Demo Video (3–5 min)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-heading">Community &amp; Course</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/kev8bits" target="_blank" rel="noopener noreferrer">GitHub (@kev8bits)</a></li>
+          <li><a href="../index.html">WDD 231 Course Portal</a></li>
+        </ul>
+        <p class="footer-meta">&copy; <span id="currentyear"></span> Kevin Herrera &bull; Santa Fe, Argentina</p>
+        <p id="lastModified" class="footer-meta"></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

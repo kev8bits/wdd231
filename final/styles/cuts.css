@@ -1,0 +1,309 @@
+.cuts-intro {
+  margin-bottom: 1.5rem;
+}
+
+.cuts-intro p {
+  color: var(--text-muted);
+  max-width: 68ch;
+}
+
+/* Filter Toolbar */
+.filter-toolbar {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter-btn {
+  background-color: var(--bg-parchment);
+  color: var(--iron-dark);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.9rem;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  border-color: var(--ember-primary);
+  color: var(--ember-primary);
+}
+
+.filter-btn.active {
+  background-color: var(--ember-primary);
+  border-color: var(--ember-primary);
+  color: var(--text-inverse);
+}
+
+.saved-filter.active {
+  background-color: var(--iron-dark);
+  border-color: var(--iron-dark);
+  color: var(--gold-spark);
+}
+
+.cuts-status {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Cards Grid (min-height prevents CLS during JSON fetch) */
+.cuts-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-content: start;
+  gap: 1.25rem;
+  min-height: 900px;
+}
+
+.cut-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.cut-card figure {
+  overflow: hidden;
+  background-color: var(--iron-dark);
+}
+
+.cut-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.cut-card-body {
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  flex: 1;
+}
+
+.cut-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.badge-ember,
+.badge-iron {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-sm);
+}
+
+.badge-ember {
+  background-color: var(--ember-primary);
+  color: var(--text-inverse);
+}
+
+.badge-iron {
+  background-color: var(--iron-dark);
+  color: var(--gold-spark);
+}
+
+.cut-card h2 {
+  font-size: 1.15rem;
+  color: var(--iron-dark);
+}
+
+.cut-meta-list {
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cut-card p {
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.cut-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+}
+
+.btn-detail,
+.btn-save {
+  flex: 1;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-detail {
+  background-color: var(--iron-dark);
+  color: var(--text-inverse);
+  border: 1px solid var(--iron-dark);
+}
+
+.btn-detail:hover {
+  background-color: var(--ember-primary);
+  border-color: var(--ember-primary);
+}
+
+.btn-save {
+  background-color: var(--bg-parchment);
+  color: var(--iron-dark);
+  border: 1px solid var(--border-subtle);
+}
+
+.btn-save.is-saved {
+  background-color: var(--gold-spark);
+  border-color: var(--gold-spark);
+  color: var(--iron-dark);
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 2rem 1.25rem;
+  text-align: center;
+}
+
+/* Native Modal Dialog */
+.cut-dialog {
+  border: 1px solid var(--iron-muted);
+  border-radius: var(--radius-md);
+  padding: 0;
+  max-width: 540px;
+  width: calc(100% - 2rem);
+  margin: auto;
+  background-color: var(--surface-card);
+  color: var(--text-main);
+}
+
+.cut-dialog::backdrop {
+  background-color: #181512cc;
+}
+
+.dialog-header {
+  background-color: var(--iron-dark);
+  color: var(--text-inverse);
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 3px solid var(--ember-primary);
+}
+
+.dialog-header h2 {
+  font-size: 1.15rem;
+  color: var(--gold-spark);
+}
+
+.close-dialog-btn {
+  background-color: var(--iron-surface);
+  border: 1px solid var(--iron-muted);
+  border-radius: var(--radius-sm);
+  color: var(--text-inverse);
+  font-size: 1.35rem;
+  width: 34px;
+  height: 34px;
+  cursor: pointer;
+}
+
+.close-dialog-btn:hover {
+  background-color: var(--ember-primary);
+}
+
+.dialog-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.dialog-body img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+
+.dialog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.specs-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  background-color: var(--bg-parchment);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem;
+  font-size: 0.84rem;
+}
+
+.specs-list dt {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.specs-list dd {
+  font-weight: 700;
+  color: var(--iron-dark);
+}
+
+.dialog-pairing {
+  background-color: var(--bg-parchment);
+  border-left: 4px solid var(--ember-primary);
+  padding: 0.65rem 0.85rem;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 40rem) {
+  .cuts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 48rem) {
+  .cut-card img {
+    transition: transform 0.3s ease;
+  }
+
+  .cut-card:hover img {
+    transform: scale(1.04);
+  }
+}
+
+@media (min-width: 60rem) {
+  .cuts-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

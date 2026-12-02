@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register for upcoming Argentine asado gatherings in Santa Fe Capital and apply for membership with La Peña del Fuego.">
+  <meta name="author" content="Kevin Herrera">
+  <meta property="og:title" content="Events &amp; Membership | La Peña del Fuego">
+  <meta property="og:description" content="Reserve your seat at our monthly wood-fire peñas along the Setúbal lagoon and join Santa Fe's asado guild.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kev8bits.github.io/wdd231/final/events.html">
+  <meta property="og:image" content="https://kev8bits.github.io/wdd231/final/images/hero-asado.webp">
+  <title>Events &amp; Membership | La Peña del Fuego</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/base-larger.css" media="(min-width: 48rem)">
+  <link rel="stylesheet" href="styles/events.css">
+  <script type="module" src="scripts/main.mjs"></script>
+</head>
+<body>
+  <div class="site-top">
+    <div class="site-top-inner">
+      <header>
+        <a href="index.html" class="brand">
+          <img src="images/logo-fuego.svg" alt="La Peña del Fuego Emblem" width="46" height="46">
+          <span>
+            <span class="brand-title">La Peña del Fuego</span>
+            <span class="brand-subtitle">Santa Fe &bull; Est. 2024</span>
+          </span>
+        </a>
+        <button id="ham-btn" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+      </header>
+
+      <nav id="nav-bar" class="navigation" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cuts.html">Cuts &amp; Techniques</a></li>
+          <li class="current"><a href="events.html" aria-current="page">Events &amp; Join</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="events-intro">
+      <h1>Monthly Peñas &amp; Guild Membership</h1>
+      <p>Our members gather once a month in Santa Fe Capital to share hardwood techniques, test regional cuts, and keep traditional parrilla hospitality alive.</p>
+    </section>
+
+    <div class="events-layout">
+      <section class="schedule-column" aria-labelledby="schedule-heading">
+        <h2 id="schedule-heading">Upcoming Santa Fe Gatherings</h2>
+
+        <article class="event-card">
+          <span class="event-tag">December 19 &bull; 12:30 PM</span>
+          <h3>Costillar &amp; Riverfront Autumn Fire</h3>
+          <p class="event-venue">Quincho Costanera Este, Santa Fe</p>
+          <p>Four-hour cross-iron beef rib roast over quebracho colorado embers, paired with provoleta and Mendoza Malbec tastings.</p>
+        </article>
+
+        <article class="event-card">
+          <span class="event-tag">January 16 &bull; 8:30 PM</span>
+          <h3>Nocturnal Achuras &amp; Embers</h3>
+          <p class="event-venue">Club Náutico Azopardo, Dique II</p>
+          <p>Evening fire session dedicated to crispy mollejas al limón, braided chinchulines, and homemade chimichurri blends.</p>
+        </article>
+
+        <article class="event-card">
+          <span class="event-tag">February 13 &bull; 11:00 AM</span>
+          <h3>Firebox Control &amp; Espinillo Workshop</h3>
+          <p class="event-venue">Quinta Guadalupe Norte, Santa Fe</p>
+          <p>Hands-on ember management clinic covering heat zones, salmuera basting, and resting times for thick strip steaks.</p>
+        </article>
+
+        <aside class="membership-tiers" aria-labelledby="tiers-heading">
+          <h2 id="tiers-heading">Guild Membership Tiers</h2>
+          <ul class="tier-list">
+            <li><strong>Apprentice (Aprendiz):</strong> Monthly peña access, firewood share, and printed cut temperature guides.</li>
+            <li><strong>Grill Master (Asador Titular):</strong> Full voting rights, lead firebox rotation, and guest invitations.</li>
+            <li><strong>Table Patron (Comensal):</strong> Priority seating at all seasonal roasts and cellar wine pairings.</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="form-column" aria-labelledby="form-heading">
+        <h2 id="form-heading">Reserve Your Seat &amp; Apply</h2>
+        <p class="form-note">Fields marked with <span aria-hidden="true">*</span><span class="visually-hidden">an asterisk</span> are required.</p>
+
+        <form method="get" action="thankyou.html" class="join-form">
+          <div class="form-group">
+            <label for="full-name">Full Name *</label>
+            <input type="text" id="full-name" name="fullName" required autocomplete="name" placeholder="Juan Manuel López">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="asador@example.com">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Mobile Phone *</label>
+            <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="+54 342 555-0192">
+          </div>
+
+          <div class="form-group">
+            <label for="membership-level">Membership Tier *</label>
+            <select id="membership-level" name="membershipLevel" required>
+              <option value="" disabled selected>Select a membership tier...</option>
+              <option value="Apprentice (Aprendiz)">Apprentice (Aprendiz)</option>
+              <option value="Grill Master (Asador Titular)">Grill Master (Asador Titular)</option>
+              <option value="Table Patron (Comensal)">Table Patron (Comensal)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="event-selection">First Peña to Attend *</label>
+            <select id="event-selection" name="eventSelection" required>
+              <option value="" disabled selected>Choose an upcoming gathering...</option>
+              <option value="Dec 19 — Costillar & Riverfront Autumn Fire">Dec 19 — Costillar &amp; Riverfront Autumn Fire</option>
+              <option value="Jan 16 — Nocturnal Achuras & Embers">Jan 16 — Nocturnal Achuras &amp; Embers</option>
+              <option value="Feb 13 — Firebox Control & Espinillo Workshop">Feb 13 — Firebox Control &amp; Espinillo Workshop</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="specialty-cut">Favorite Parrilla Cut</label>
+            <input type="text" id="specialty-cut" name="specialtyCut" placeholder="e.g., Vacío, Entraña, Asado de Tira">
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Dietary Notes or Guest Count</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Optional notes for the asador team..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Confirm Registration</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-heading">La Peña del Fuego</p>
+        <p>Av. Almirante Brown 5200, Costanera</p>
+        <p>S3000 Santa Fe Capital, Argentina</p>
+        <p>contacto@penadelfuego.org.ar</p>
+      </div>
+
+      <div>
+        <p class="footer-heading">Project Resources</p>
+        <ul class="footer-links">
+          <li><a href="attributions.html">Resource Attributions</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">JavaScript Demo Video (3–5 min)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-heading">Community &amp; Course</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/kev8bits" target="_blank" rel="noopener noreferrer">GitHub (@kev8bits)</a></li>
+          <li><a href="../index.html">WDD 231 Course Portal</a></li>
+        </ul>
+        <p class="footer-meta">&copy; <span id="currentyear"></span> Kevin Herrera &bull; Santa Fe, Argentina</p>
+        <p id="lastModified" class

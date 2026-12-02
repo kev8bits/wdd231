@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore 16 traditional Argentine asado cuts, hardwood recommendations, cooking times, and save your personal grill list with La Peña del Fuego.">
+  <meta name="author" content="Kevin Herrera">
+  <meta property="og:title" content="Cuts &amp; Wood-Fire Techniques | La Peña del Fuego">
+  <meta property="og:description" content="Filter 16 Argentine beef, pork, poultry, and achura cuts by category, heat level, and quebracho or espinillo wood pairing.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kev8bits.github.io/wdd231/final/cuts.html">
+  <meta property="og:image" content="https://kev8bits.github.io/wdd231/final/images/hero-asado.webp">
+  <title>Cuts &amp; Wood-Fire Techniques | La Peña del Fuego</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/asado-de-tira.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/base-larger.css" media="(min-width: 48rem)">
+  <link rel="stylesheet" href="styles/cuts.css">
+  <script type="module" src="scripts/main.mjs"></script>
+</head>
+<body>
+  <div class="site-top">
+    <div class="site-top-inner">
+      <header>
+        <a href="index.html" class="brand">
+          <img src="images/logo-fuego.svg" alt="La Peña del Fuego Emblem" width="46" height="46">
+          <span>
+            <span class="brand-title">La Peña del Fuego</span>
+            <span class="brand-subtitle">Santa Fe &bull; Est. 2024</span>
+          </span>
+        </a>
+        <button id="ham-btn" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+      </header>
+
+      <nav id="nav-bar" class="navigation" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="current"><a href="cuts.html" aria-current="page">Cuts &amp; Techniques</a></li>
+          <li><a href="events.html">Events &amp; Join</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="cuts-intro">
+      <h1>Argentine Grill Cuts &amp; Wood-Fire Techniques</h1>
+      <p>Filter our 16 foundational cuts by category, inspect ember times and hardwood pairings, and bookmark cuts into your personal <strong>Grill List</strong> stored locally in your browser.</p>
+    </section>
+
+    <section class="filter-toolbar" aria-label="Filter grill cuts">
+      <div id="filter-buttons" class="filter-buttons">
+        <button type="button" class="filter-btn active" data-filter="all">All Cuts (16)</button>
+        <button type="button" class="filter-btn" data-filter="Beef Cuts">Beef Cuts</button>
+        <button type="button" class="filter-btn" data-filter="Specialty Roasts">Specialty Roasts</button>
+        <button type="button" class="filter-btn" data-filter="Pork &amp; Poultry">Pork &amp; Poultry</button>
+        <button type="button" class="filter-btn" data-filter="Achuras &amp; Starters">Achuras &amp; Starters</button>
+        <button type="button" class="filter-btn saved-filter" data-filter="saved">My Grill List (<span id="saved-count">0</span>)</button>
+      </div>
+      <p id="cuts-status" class="cuts-status" aria-live="polite">Showing 16 traditional grill cuts</p>
+    </section>
+
+    <section aria-labelledby="catalog-heading">
+      <h2 id="catalog-heading" class="visually-hidden">Parrilla Cuts Catalog</h2>
+      <div id="cuts-grid" class="cuts-grid"></div>
+    </section>
+
+    <dialog id="cut-dialog" class="cut-dialog" aria-labelledby="dialog-cut-title">
+      <div class="dialog-header">
+        <h2 id="dialog-cut-title">Cut Preparation Guide</h2>
+        <button id="close-cut-dialog" class="close-dialog-btn" type="button" aria-label="Close preparation guide">&times;</button>
+      </div>
+      <div class="dialog-body">
+        <img id="dialog-cut-image" src="images/asado-de-tira.webp" alt="Selected Argentine grill cut preview" width="400" height="267">
+        <div class="dialog-tags">
+          <span id="dialog-cut-category" class="badge-ember"></span>
+          <span id="dialog-cut-heat" class="badge-iron"></span>
+        </div>
+        <dl class="specs-list">
+          <div>
+            <dt>Cooking Time</dt>
+            <dd id="dialog-cut-time"></dd>
+          </div>
+          <div>
+            <dt>Hardwood</dt>
+            <dd id="dialog-cut-wood"></dd>
+          </div>
+          <div>
+            <dt>Target Doneness</dt>
+            <dd id="dialog-cut-doneness"></dd>
+          </div>
+        </dl>
+        <p id="dialog-cut-description" class="dialog-description"></p>
+        <p id="dialog-cut-pairing" class="dialog-pairing"></p>
+      </div>
+    </dialog>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-heading">La Peña del Fuego</p>
+        <p>Av. Almirante Brown 5200, Costanera</p>
+        <p>S3000 Santa Fe Capital, Argentina</p>
+        <p>contacto@penadelfuego.org.ar</p>
+      </div>
+
+      <div>
+        <p class="footer-heading">Project Resources</p>
+        <ul class="footer-links">
+          <li><a href="attributions.html">Resource Attributions</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">JavaScript Demo Video (3–5 min)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-heading">Community &amp; Course</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/kev8bits" target="_blank" rel="noopener noreferrer">GitHub (@kev8bits)</a></li>
+          <li><a href="../index.html">WDD 231 Course Portal</a></li>
+        </ul>
+        <p class="footer-meta">&copy; <span id="currentyear"></span> Kevin Herrera &bull; Santa Fe, Argentina</p>
+        <p id="lastModified" class="footer-meta"></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
