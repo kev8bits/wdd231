@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn traditional Argentine mate curing, water temperature, and the mountain technique alongside Truco card rankings and a live match scoreboard.">
+    <meta name="author" content="Kevin Herrera">
+    <meta property="og:title" content="Mate Ritual &amp; Truco Table | La Peña del Fuego">
+    <meta property="og:description" content="Master Argentine yerba mate preparation, review Truco card rankings, and keep score up to 30 points with our interactive matchstick board.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kev8bits.github.io/wdd231/final/traditions.html">
+    <meta property="og:image" content="https://kev8bits.github.io/wdd231/final/images/hero-asado.webp">
+    <title>Mate Ritual &amp; Truco Table | La Peña del Fuego</title>
+    <link rel="icon" href="images/logo-fuego.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/base-larger.css" media="(min-width: 48rem)">
+    <link rel="stylesheet" href="styles/traditions.css">
+    <script type="module" src="scripts/main.mjs"></script>
+</head>
+<body>
+  <div class="site-top">
+    <div class="site-top-inner">
+      <header>
+        <a href="index.html" class="brand">
+          <img src="images/logo-fuego.svg" alt="La Peña del Fuego Emblem" width="46" height="46">
+          <span>
+            <span class="brand-title">La Peña del Fuego</span>
+            <span class="brand-subtitle">Santa Fe &bull; Est. 2024</span>
+          </span>
+        </a>
+        <button id="ham-btn" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false"></button>
+      </header>
+
+      <nav id="nav-bar" class="navigation" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cuts.html">Cuts &amp; Techniques</a></li>
+          <li><a href="events.html">Events &amp; Join</a></li>
+          <li class="current"><a href="traditions.html" aria-current="page">Mate &amp; Truco</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="traditions-intro">
+      <h1>Mate Ritual &amp; Truco Table</h1>
+      <p>Every Argentine asado begins with a round of mate while the quebracho turns to embers and ends around the card table with a 30-point game of Truco.</p>
+    </section>
+
+    <div class="traditions-layout">
+      <div class="guide-column">
+        <article class="guide-card" aria-labelledby="mate-heading">
+          <div class="card-top">
+            <h2 id="mate-heading">The Art of Preparing Mate</h2>
+            <span class="mono-tag">75°–80°C Water</span>
+          </div>
+
+          <div class="curing-box">
+            <p class="curing-label">Select your gourd material for curing &amp; care advice:</p>
+            <div id="mate-material-buttons" class="material-buttons">
+              <button type="button" class="mat-btn active" data-material="calabash">Calabash Gourd</button>
+              <button type="button" class="mat-btn" data-material="wood">Algarrobo Wood</button>
+              <button type="button" class="mat-btn" data-material="steel">Stainless Steel</button>
+            </div>
+            <p id="mate-curing-text" class="curing-text">Cure a natural calabash gourd before first use by filling it with damp used yerba and warm water for 24 hours, then scraping the inner membrane gently with a spoon.</p>
+          </div>
+
+          <ol class="ritual-steps">
+            <li><strong>Fill &amp; Shake:</strong> Fill the mate three-quarters full with yerba, cover the top with your palm, turn it upside down, and shake firmly to bring coarser stems to the bottom.</li>
+            <li><strong>Build the Mountain (Montañita):</strong> Tilt the gourd at 45° so the yerba rests on one side, leaving a dry slope on top that preserves flavor across pours.</li>
+            <li><strong>Moisten &amp; Seat the Bombilla:</strong> Pour a splash of warm water (50°C) into the lower pocket, wait 30 seconds, and press a flat <em>pico de loro</em> bombilla firmly to the base—never stir it afterward.</li>
+            <li><strong>Pour Steady:</strong> Brew with 75°–80°C water (never boiling) right next to the bombilla stem so the dry mountain feeds gradually.</li>
+          </ol>
+        </article>
+
+        <article class="guide-card" aria-labelledby="truco-rules-heading">
+          <div class="card-top">
+            <h2 id="truco-rules-heading">Argentine Truco Hierarchy &amp; Calls</h2>
+            <span class="mono-tag">40-Card Spanish Deck</span>
+          </div>
+
+          <table class="cards-table">
+            <thead>
+              <tr>
+                <th scope="col">Rank</th>
+                <th scope="col">Card</th>
+                <th scope="col">Traditional Name</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1st</td>
+                <td>1 of Swords (Espadas)</td>
+                <td>Ancho de Espadas</td>
+              </tr>
+              <tr>
+                <td>2nd</td>
+                <td>1 of Clubs (Bastos)</td>
+                <td>Ancho de Bastos</td>
+              </tr>
+              <tr>
+                <td>3rd</td>
+                <td>7 of Swords (Espadas)</td>
+                <td>Siete de Espadas</td>
+              </tr>
+              <tr>
+                <td>4th</td>
+                <td>7 of Coins (Oros)</td>
+                <td>Siete de Oros</td>
+              </tr>
+              <tr>
+                <td>5th</td>
+                <td>All 3s</td>
+                <td>Los Tres</td>
+              </tr>
+              <tr>
+                <td>6th</td>
+                <td>All 2s</td>
+                <td>Los Dos</td>
+              </tr>
+              <tr>
+                <td>7th</td>
+                <td>1 of Coins &amp; 1 of Cups</td>
+                <td>Anchos Falsos</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <ul class="calls-list">
+            <li><strong>Envido Calls:</strong> <em>Envido</em> (2 pts), <em>Real Envido</em> (3 pts), and <em>Falta Envido</em> (points needed for the leader to reach 30).</li>
+            <li><strong>Trick Calls:</strong> Standard hand (1 pt), <em>Truco</em> (2 pts), <em>Retruco</em> (3 pts), and <em>Vale Cuatro</em> (4 pts).</li>
+          </ul>
+        </article>
+      </div>
+
+      <aside id="truco-board" class="scoreboard-column" aria-labelledby="scoreboard-heading">
+        <div class="scoreboard-card">
+          <div class="card-top">
+            <h2 id="scoreboard-heading">Truco Scoreboard</h2>
+            <span class="mono-tag">15 Malas / 15 Buenas</span>
+          </div>
+
+          <p id="truco-status" class="truco-status" aria-live="polite">Match in progress — first team to 30 points wins.</p>
+
+          <div class="teams-grid">
+            <section class="team-panel" aria-labelledby="nosotros-title">
+              <div class="team-header">
+                <h3 id="nosotros-title">Nosotros</h3>
+                <span id="nosotros-score" class="score-readout">0 / 30</span>
+              </div>
+              <p id="nosotros-stage" class="stage-label">Malas (0–15)</p>
+              <div id="nosotros-matches" class="matches-container" aria-label="Nosotros matchstick tally"></div>
+              <div class="score-controls">
+                <button type="button" class="btn-score" data-team="nosotros" data-delta="1">+1</button>
+                <button type="button" class="btn-score" data-team="nosotros" data-delta="2">+2</button>
+                <button type="button" class="btn-score btn-minus" data-team="nosotros" data-delta="-1" aria-label="Subtract 1 point from Nosotros">-1</button>
+              </div>
+            </section>
+
+            <section class="team-panel" aria-labelledby="ellos-title">
+              <div class="team-header">
+                <h3 id="ellos-title">Ellos</h3>
+                <span id="ellos-score" class="score-readout">0 / 30</span>
+              </div>
+              <p id="ellos-stage" class="stage-label">Malas (0–15)</p>
+              <div id="ellos-matches" class="matches-container" aria-label="Ellos matchstick tally"></div>
+              <div class="score-controls">
+                <button type="button" class="btn-score" data-team="ellos" data-delta="1">+1</button>
+                <button type="button" class="btn-score" data-team="ellos" data-delta="2">+2</button>
+                <button type="button" class="btn-score btn-minus" data-team="ellos" data-delta="-1" aria-label="Subtract 1 point from Ellos">-1</button>
+              </div>
+            </section>
+          </div>
+
+          <button type="button" id="reset-truco-btn" class="btn-reset">Reset Match (0–0)</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-heading">La Peña del Fuego</p>
+        <p>Av. Almirante Brown 5200, Costanera</p>
+        <p>S3000 Santa Fe Capital, Argentina</p>
+        <p>contacto@penadelfuego.org.ar</p>
+      </div>
+
+      <div>
+        <p class="footer-heading">Project Resources</p>
+        <ul class="footer-links">
+          <li><a href="attributions.html">Resource Attributions</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">JavaScript Demo Video (3–5 min)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-heading">Community &amp; Course</p>
+        <ul class="footer-links">
+          <li><a href="https://github.com/kev8bits" target="_blank" rel="noopener noreferrer">GitHub (@kev8bits)</a></li>
+          <li><a href="../index.html">WDD 231 Course Portal</a></li>
+        </ul>
+        <p class="footer-meta">&copy; <span id="currentyear"></span> Kevin Herrera &bull; Santa Fe, Argentina</p>
+        <p id="lastModified" class="footer-meta"></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

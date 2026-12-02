@@ -1,0 +1,295 @@
+.traditions-intro {
+  margin-bottom: 1.75rem;
+}
+
+.traditions-intro p {
+  color: var(--text-muted);
+  max-width: 68ch;
+}
+
+.traditions-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.guide-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.guide-card,
+.scoreboard-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--ember-primary);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0.6rem;
+}
+
+.card-top h2 {
+  font-size: 1.25rem;
+  color: var(--iron-dark);
+}
+
+.mono-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  background-color: var(--iron-dark);
+  color: var(--gold-spark);
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-sm);
+}
+
+/* Mate Material Switcher */
+.curing-box {
+  background-color: var(--bg-parchment);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.curing-label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--iron-dark);
+}
+
+.material-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.mat-btn {
+  background-color: var(--surface-card);
+  color: var(--iron-dark);
+  border: 1px solid var(--iron-muted);
+  border-radius: var(--radius-sm);
+  padding: 0.4rem 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mat-btn.active {
+  background-color: var(--ember-primary);
+  border-color: var(--ember-primary);
+  color: var(--text-inverse);
+}
+
+.curing-text {
+  font-size: 0.92rem;
+}
+
+.ritual-steps,
+.calls-list {
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  font-size: 0.93rem;
+}
+
+/* Truco Table */
+.cards-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.cards-table th,
+.cards-table td {
+  text-align: left;
+  padding: 0.55rem 0.65rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.cards-table th {
+  background-color: var(--iron-dark);
+  color: var(--gold-spark);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.cards-table tbody tr:nth-child(even) {
+  background-color: var(--bg-parchment);
+}
+
+/* Truco Scoreboard */
+.truco-status {
+  background-color: var(--bg-parchment);
+  border-left: 4px solid var(--ember-primary);
+  padding: 0.55rem 0.75rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.teams-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+}
+
+.team-panel {
+  background-color: var(--bg-parchment);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.team-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--iron-dark);
+  padding-bottom: 0.35rem;
+}
+
+.team-header h3 {
+  font-size: 1.1rem;
+  color: var(--iron-dark);
+}
+
+.score-readout {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ember-primary);
+}
+
+.stage-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.matches-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-height: 235px;
+}
+
+.half-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.boxes-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+/* 5-Matchstick Square */
+.match-box {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--border-subtle);
+  border-radius: 2px;
+  background-color: var(--surface-card);
+}
+
+.match-box.s-top {
+  border-top-color: var(--ember-primary);
+}
+
+.match-box.s-right {
+  border-right-color: var(--ember-primary);
+}
+
+.match-box.s-bottom {
+  border-bottom-color: var(--ember-primary);
+}
+
+.match-box.s-left {
+  border-left-color: var(--ember-primary);
+}
+
+.match-box.s-diag::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -3px;
+  width: 36px;
+  height: 3px;
+  background-color: var(--iron-dark);
+  transform: translateY(-50%) rotate(-45deg);
+}
+
+.score-controls {
+  display: flex;
+  gap: 0.35rem;
+  margin-top: auto;
+}
+
+.btn-score,
+.btn-reset {
+  padding: 0.5rem 0.65rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-score {
+  flex: 1;
+  background-color: var(--ember-primary);
+  color: var(--text-inverse);
+  border: none;
+}
+
+.btn-score:hover {
+  background-color: var(--ember-hover);
+}
+
+.btn-minus {
+  background-color: var(--iron-dark);
+  color: var(--gold-spark);
+}
+
+.btn-reset {
+  width: 100%;
+  background-color: var(--iron-dark);
+  color: var(--text-inverse);
+  border: none;
+}
+
+.btn-reset:hover {
+  background-color: var(--ember-primary);
+}
+
+@media (min-width: 54rem) {
+  .traditions-layout {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}

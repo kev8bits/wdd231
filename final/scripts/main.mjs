@@ -18,4 +18,9 @@ document.addEventListener('DOMContentLoaded', async () => {
         const { initThankYouPage } = await import('./events-form.mjs');
         initThankYouPage();
     }
+
+    if (document.querySelector('#truco-board')) {
+        const { initTraditionsPage } = await import('./truco-mate.mjs');
+        initTraditionsPage();
+    }
 });
