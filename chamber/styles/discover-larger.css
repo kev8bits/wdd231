@@ -1,15 +1,20 @@
-/* ==========================================================================
-   Discover Page Responsive Layouts (Medium & Large Viewports)
-   ========================================================================== */
-
 /* Medium Screens: 641px to 1024px (40.0625rem to 64rem) */
 @media only screen and (min-width: 40.0625rem) {
+  .demographics-strip {
+    padding: 1.25rem;
+  }
+
   .stats-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+
+  .stat-value {
+    font-size: 1.2rem;
   }
 
   .discover-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas:
       "card1 card1"
       "card2 card3"
@@ -20,17 +25,23 @@
   }
 
   /* Featured full-row cards in Medium view use horizontal layout */
+  .discover-card:nth-child(1),
+  .discover-card:nth-child(4),
   .discover-card[data-area="card1"],
   .discover-card[data-area="card4"] {
     flex-direction: row;
   }
 
+  .discover-card:nth-child(1) figure,
+  .discover-card:nth-child(4) figure,
   .discover-card[data-area="card1"] figure,
   .discover-card[data-area="card4"] figure {
     width: 45%;
     flex-shrink: 0;
   }
 
+  .discover-card:nth-child(1) figure img,
+  .discover-card:nth-child(4) figure img,
   .discover-card[data-area="card1"] figure img,
   .discover-card[data-area="card4"] figure img {
     height: 100%;
@@ -55,49 +66,69 @@
   main,
   footer {
     max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .discover-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     grid-template-areas:
-      "card1 card1 card2 card3"
-      "card4 card5 card6 card6"
+      "card1 card1 card2 card2"
+      "card3 card4 card5 card6"
       "card7 card7 card8 card8";
     gap: 1.5rem;
   }
 
-  /* Reset card1 and card4 to vertical layout inside the 4-column bento grid */
-  .discover-card[data-area="card1"],
+  /* Reset card4 to vertical layout inside the 4-card middle row */
+  .discover-card:nth-child(4),
   .discover-card[data-area="card4"] {
     flex-direction: column;
   }
 
-  .discover-card[data-area="card1"] figure,
+  .discover-card:nth-child(4) figure,
   .discover-card[data-area="card4"] figure {
     width: 100%;
   }
 
-  .discover-card[data-area="card1"] figure img,
+  .discover-card:nth-child(4) figure img,
   .discover-card[data-area="card4"] figure img {
-    height: 210px;
+    height: 200px;
     min-height: 0;
   }
 
-  /* Wide bottom cards use side-by-side layout on large desktop */
+  /* Wide 2-column cards on top and bottom rows use consistent horizontal layout */
+  .discover-card:nth-child(1),
+  .discover-card:nth-child(2),
+  .discover-card:nth-child(7),
+  .discover-card:nth-child(8),
+  .discover-card[data-area="card1"],
+  .discover-card[data-area="card2"],
   .discover-card[data-area="card7"],
   .discover-card[data-area="card8"] {
     flex-direction: row;
   }
 
+  .discover-card:nth-child(1) figure,
+  .discover-card:nth-child(2) figure,
+  .discover-card:nth-child(7) figure,
+  .discover-card:nth-child(8) figure,
+  .discover-card[data-area="card1"] figure,
+  .discover-card[data-area="card2"] figure,
   .discover-card[data-area="card7"] figure,
   .discover-card[data-area="card8"] figure {
     width: 44%;
     flex-shrink: 0;
   }
 
+  .discover-card:nth-child(1) figure img,
+  .discover-card:nth-child(2) figure img,
+  .discover-card:nth-child(7) figure img,
+  .discover-card:nth-child(8) figure img,
+  .discover-card[data-area="card1"] figure img,
+  .discover-card[data-area="card2"] figure img,
   .discover-card[data-area="card7"] figure img,
   .discover-card[data-area="card8"] figure img {
     height: 100%;
-    min-height: 210px;
+    min-height: 215px;
   }
 }

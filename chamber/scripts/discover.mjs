@@ -96,7 +96,7 @@ function renderDiscoverCards(places) {
     places.forEach((place, index) => {
         const card = document.createElement('article');
         card.className = 'discover-card';
-        card.dataset.area = place.id;
+        card.dataset.area = `card${index + 1}`;
 
         const figure = document.createElement('figure');
         const img = document.createElement('img');
@@ -108,7 +108,7 @@ function renderDiscoverCards(places) {
             img.fetchPriority = 'high';
         } else if (index > 1) {
             img.loading = 'lazy';
-        } 
+        }
         figure.appendChild(img);
 
         const content = document.createElement('div');
