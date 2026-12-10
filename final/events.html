@@ -25,7 +25,7 @@
     <div class="site-top-inner">
       <header>
         <a href="index.html" class="brand">
-          <img src="images/logo-fuego.svg" alt="La Peña del Fuego Emblem" width="46" height="46">
+          <img src="images/logo-fuego.svg" alt="" width="46" height="46">
           <span>
             <span class="brand-title">La Peña del Fuego</span>
             <span class="brand-subtitle">Santa Fe &bull; Est. 2024</span>
@@ -91,22 +91,22 @@
         <p class="form-note">Fields marked with <span aria-hidden="true">*</span><span class="visually-hidden">an asterisk</span> are required.</p>
 
         <form method="get" action="thankyou.html" class="join-form">
-          <div class="form-group">
+          <div class="field-group">
             <label for="full-name">Full Name *</label>
             <input type="text" id="full-name" name="fullName" required autocomplete="name" placeholder="Juan Manuel López">
           </div>
 
-          <div class="form-group">
+          <div class="field-group">
             <label for="email">Email Address *</label>
             <input type="email" id="email" name="email" required autocomplete="email" placeholder="asador@example.com">
           </div>
 
-          <div class="form-group">
+          <div class="field-group">
             <label for="phone">Mobile Phone *</label>
             <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="+54 342 555-0192">
           </div>
 
-          <div class="form-group">
+          <div class="field-group">
             <label for="membership-level">Membership Tier *</label>
             <select id="membership-level" name="membershipLevel" required>
               <option value="" disabled selected>Select a membership tier...</option>
@@ -116,7 +116,7 @@
             </select>
           </div>
 
-          <div class="form-group">
+          <div class="field-group">
             <label for="event-selection">First Peña to Attend *</label>
             <select id="event-selection" name="eventSelection" required>
               <option value="" disabled selected>Choose an upcoming gathering...</option>
@@ -126,49 +126,6 @@
             </select>
           </div>
 
-          <div class="form-group">
+          <div class="field-group">
             <label for="specialty-cut">Favorite Parrilla Cut</label>
-            <input type="text" id="specialty-cut" name="specialtyCut" placeholder="e.g., Vacío, Entraña, Asado de Tira">
-          </div>
-
-          <div class="form-group">
-            <label for="notes">Dietary Notes or Guest Count</label>
-            <textarea id="notes" name="notes" rows="3" placeholder="Optional notes for the asador team..."></textarea>
-          </div>
-
-          <button type="submit" class="btn-submit">Confirm Registration</button>
-        </form>
-      </section>
-    </div>
-  </main>
-
-  <footer>
-    <div class="footer-grid">
-      <div>
-        <p class="footer-heading">La Peña del Fuego</p>
-        <p>Av. Almirante Brown 5200, Costanera</p>
-        <p>S3000 Santa Fe Capital, Argentina</p>
-        <p>contacto@penadelfuego.org.ar</p>
-      </div>
-
-      <div>
-        <p class="footer-heading">Project Resources</p>
-        <ul class="footer-links">
-          <li><a href="attributions.html">Resource Attributions</a></li>
-          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">JavaScript Demo Video (3–5 min)</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <p class="footer-heading">Community &amp; Course</p>
-        <ul class="footer-links">
-          <li><a href="https://github.com/kev8bits" target="_blank" rel="noopener noreferrer">GitHub (@kev8bits)</a></li>
-          <li><a href="../index.html">WDD 231 Course Portal</a></li>
-        </ul>
-        <p class="footer-meta">&copy; <span id="currentyear"></span> Kevin Herrera &bull; Santa Fe, Argentina</p>
-        <p id="lastModified" class="footer-meta"></p>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
+            <input type="text" id="specialty-cut"

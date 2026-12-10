@@ -98,21 +98,21 @@
   gap: 0.95rem;
 }
 
-.form-group {
+.field-group {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
 }
 
-.form-group label {
+.field-group label {
   font-weight: 700;
   font-size: 0.9rem;
   color: var(--iron-dark);
 }
 
-.form-group input,
-.form-group select,
-.form-group textarea {
+.field-group input,
+.field-group select,
+.field-group textarea {
   font-family: var(--font-body);
   font-size: 0.95rem;
   color: var(--text-main);

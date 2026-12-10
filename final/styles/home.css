@@ -100,7 +100,7 @@
   margin-bottom: 2.25rem;
 }
 
-.panel {
+.dash-panel {
   background-color: var(--surface-card);
   border: 1px solid var(--border-subtle);
   border-top: 4px solid var(--ember-primary);
@@ -111,7 +111,7 @@
   gap: 0.85rem;
 }
 
-.panel-header {
+.dash-panel-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -120,7 +120,7 @@
   padding-bottom: 0.6rem;
 }
 
-.panel-header h2 {
+.dash-panel-header h2 {
   font-size: 1.15rem;
   color: var(--iron-dark);
 }
