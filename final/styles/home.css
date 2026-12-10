@@ -42,8 +42,8 @@
   margin-top: 0.35rem;
 }
 
-.btn-primary,
-.btn-secondary {
+.cta-primary,
+.cta-secondary {
   display: inline-block;
   padding: 0.7rem 1.2rem;
   border-radius: var(--radius-sm);
@@ -52,23 +52,23 @@
   text-decoration: none;
 }
 
-.btn-primary {
+.cta-primary {
   background-color: var(--ember-primary);
   color: var(--text-inverse);
 }
 
-.btn-primary:hover {
+.cta-primary:hover {
   background-color: var(--ember-hover);
   color: var(--text-inverse);
 }
 
-.btn-secondary {
+.cta-secondary {
   background-color: var(--iron-surface);
   color: var(--gold-spark);
   border: 1px solid var(--gold-spark);
 }
 
-.btn-secondary:hover {
+.cta-secondary:hover {
   background-color: var(--gold-spark);
   color: var(--iron-dark);
 }
